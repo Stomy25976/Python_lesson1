@@ -1,0 +1,15 @@
+.idea
+
+# Виртуальное окружение
+.venv/
+venv/
+env/
+
+# Кеши Python
+__pycache__/
+*.pyc
+
+# Логи
+*.log
+
+.env
